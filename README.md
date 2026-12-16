@@ -368,42 +368,6 @@ Scripts développés ou utilisés dans le cadre du projet :
 | Compatibilité Python | Adaptation des appels de communication ZeroMQ |
 | Collecte des mesures | Développement de scripts de traitement dédiés |
 
-## 📁 10. Organisation du dépôt
-
-```text
-OpenBTS-GSM-SDR-USRP-B210/
-│
-├── README.md
-│
-├── docs/
-│   ├── rapport_projet.pdf
-│   └── documentation_technique.pdf
-│
-├── configuration/
-│   ├── config_openbts.xlsx
-│   ├── sip.conf.example
-│   └── extensions.conf.example
-│
-├── scripts/
-│   ├── collecte_mesures.py
-│   ├── ecoute_api.py
-│   └── parse_chans.py
-│
-├── mesures/
-│   ├── mesures_radio.xlsx
-│   ├── mesures_sms.xlsx
-│   └── modeles_propagation.xlsx
-│
-├── analyses/
-│   ├── path_loss/
-│   └── graphiques/
-│
-└── media/
-    ├── images/
-    └── demonstrations/
-```
-
-Cette structure est indicative et doit correspondre aux fichiers réellement présents dans le dépôt.
 
 ## 🔒 11. Sécurité et cadre réglementaire
 
